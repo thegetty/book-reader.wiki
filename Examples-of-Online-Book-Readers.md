@@ -13,3 +13,4 @@
 - **[Guggenheim](http://www.guggenheim.org/component/flippingbook/book/129?tmpl=component)**
 - **[MetPublications](http://www.metmuseum.org/art/metpublications/American_Paradise_The_World_of_the_Hudson_River_School)**
 - **[LACMA Reading Room](http://www.lacma.org/reading-room)**
+- **[Walters Art Museum](http://art.thewalters.org/detail/20337/imperial-menologion-with-scenes-of-martyrdom-2/)**
