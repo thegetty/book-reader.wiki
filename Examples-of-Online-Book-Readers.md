@@ -10,6 +10,7 @@
 - **[BookRix](http://www.bookrix.com/book.html?bookID=credense_1306660881.6563980579#0,558,37476)**
 - **[Turn.js](http://www.turnjs.com/#samples/steve-jobs)**
 - **Kindle Reader**, https://read.amazon.com/
+- **[Monocle Reader](http://monocle.inventivelabs.com.au/)**: This used to power the booki.sh service but this seems to no longer exist.
 
 ## Museums
 
