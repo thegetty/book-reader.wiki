@@ -5,8 +5,10 @@
 - **[read.gov](http://www.read.gov/books/)** Library of Congress Branded Internet Archive Reader
 - **[Pelican Books](https://www.pelicanbooks.com/library)**, web-based ebook reader
 - **[The Shape of Design](http://read.shapeofdesignbook.com/chapter01.html)**, a multi-format book by Frank Chimero
-
-- **Guggenheim**, http://www.guggenheim.org/component/flippingbook/book/129?tmpl=component
-- **MetPublications**, http://www.metmuseum.org/art/metpublications/American_Paradise_The_World_of_the_Hudson_River_School
-
 -**OverDrive Online**, http://readinfo.overdrive.com/
+
+## Museums
+
+- **[Guggenheim](http://www.guggenheim.org/component/flippingbook/book/129?tmpl=component)**
+- **[MetPublications](http://www.metmuseum.org/art/metpublications/American_Paradise_The_World_of_the_Hudson_River_School)**
+- **[LACMA Reading Room](http://www.lacma.org/reading-room)**
