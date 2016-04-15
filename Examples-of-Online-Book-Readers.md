@@ -5,8 +5,8 @@
 - **[read.gov](http://www.read.gov/books/)** Library of Congress Branded Internet Archive Reader
 - **[Pelican Books](https://www.pelicanbooks.com/library)**, web-based ebook reader
 - **[The Shape of Design](http://read.shapeofdesignbook.com/chapter01.html)**, a multi-format book by Frank Chimero
--**OverDrive Online**, http://readinfo.overdrive.com/
-
+- **OverDrive Online**, http://readinfo.overdrive.com/
+- **hathi trust** http://babel.hathitrust.org/cgi/pt?id=mdp.39015069268087;view=1up;seq=7
 ## Museums
 
 - **[Guggenheim](http://www.guggenheim.org/component/flippingbook/book/129?tmpl=component)**
