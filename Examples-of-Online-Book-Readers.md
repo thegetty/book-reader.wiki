@@ -7,6 +7,7 @@
 - **[The Shape of Design](http://read.shapeofdesignbook.com/chapter01.html)**, a multi-format book by Frank Chimero
 - **OverDrive Online**, http://readinfo.overdrive.com/
 - **hathi trust**, http://babel.hathitrust.org/cgi/pt?id=mdp.39015069268087;view=1up;seq=7
+- **[BookRix](http://www.bookrix.com/book.html?bookID=credense_1306660881.6563980579#0,558,37476)**
 
 ## Museums
 
