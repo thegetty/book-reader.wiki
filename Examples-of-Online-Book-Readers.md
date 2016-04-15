@@ -4,3 +4,4 @@
 - **UC Press**, Luminos, http://www.luminosoa.org/site/books/read/13/451/imperial-matter/
 - **[read.gov](http://www.read.gov/books/)** Library of Congress Branded Internet Archive Reader
 - **[Pelican Books](https://www.pelicanbooks.com/library)**, web-based ebook reader
+- **[The Shape of Design](http://read.shapeofdesignbook.com/chapter01.html)**, a multi-format book by Frank Chimero
