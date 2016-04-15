@@ -1,4 +1,4 @@
-- **[Internet Archive Book Reader](http://www.archive.org/stream/birdbookillustra00reedrich#page/n3/mode/2up)**, (repo [here](https://github.com/openlibrary/bookreader)) 
+- **[Internet Archive Book Reader](http://www.archive.org/stream/birdbookillustra00reedrich#page/n3/mode/2up)**, (repo [here](https://github.com/openlibrary/bookreader)), [Annotated version](http://www.19thc-artworldwide.org/images/stories/spring_13/articles/omalley_barush/album_images/lewis_miller_guide_to_central_park/index.html#page/7/mode/2up)
 - **[Amazon Look Inside](http://www.amazon.com/What-Are-You-Looking-Surprising/dp/0142180297/ref=sr_1_11?s=books&ie=UTF8&qid=1460672355&sr=1-11&keywords=art+history)**, 
 - **[Google Books](https://books.google.com/books?id=Gh02AgAAQBAJ&printsec=frontcover&hl=en#v=onepage&q&f=false)**, 
 - **[UC Press](http://www.luminosoa.org/site/books/read/13/451/imperial-matter/)**, Luminos
