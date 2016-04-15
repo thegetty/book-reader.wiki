@@ -11,6 +11,7 @@
 - **[Turn.js](http://www.turnjs.com/#samples/steve-jobs)**
 - **Kindle Reader**, https://read.amazon.com/
 - **[Monocle Reader](http://monocle.inventivelabs.com.au/)**: This used to power the booki.sh service but this seems to no longer exist.
+- **[Safari Books Online](https://www.safaribooksonline.com/library/view/learning-python-5th/9781449355722/pr04.html)**
 
 ## Museums
 
