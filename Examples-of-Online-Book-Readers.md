@@ -1,7 +1,7 @@
-- **Internet Archive Book Reader**, http://www.archive.org/stream/birdbookillustra00reedrich#page/n3/mode/2up
-- **Amazon Look Inside**, http://www.amazon.com/What-Are-You-Looking-Surprising/dp/0142180297/ref=sr_1_11?s=books&ie=UTF8&qid=1460672355&sr=1-11&keywords=art+history
-- **Google Books**, https://books.google.com/books?id=Gh02AgAAQBAJ&printsec=frontcover&hl=en#v=onepage&q&f=false
-- **UC Press**, Luminos, http://www.luminosoa.org/site/books/read/13/451/imperial-matter/
+- **[Internet Archive Book Reader](http://www.archive.org/stream/birdbookillustra00reedrich#page/n3/mode/2up)**, 
+- **[Amazon Look Inside](http://www.amazon.com/What-Are-You-Looking-Surprising/dp/0142180297/ref=sr_1_11?s=books&ie=UTF8&qid=1460672355&sr=1-11&keywords=art+history)**, 
+- **[Google Books](https://books.google.com/books?id=Gh02AgAAQBAJ&printsec=frontcover&hl=en#v=onepage&q&f=false)**, 
+- **(UC Press)[http://www.luminosoa.org/site/books/read/13/451/imperial-matter/]**, Luminos
 - **[read.gov](http://www.read.gov/books/)** Library of Congress Branded Internet Archive Reader
 - **[Pelican Books](https://www.pelicanbooks.com/library)**, web-based ebook reader
 - **[The Shape of Design](http://read.shapeofdesignbook.com/chapter01.html)**, a multi-format book by Frank Chimero
